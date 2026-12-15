@@ -7,7 +7,7 @@ on:
 
 jobs:
   automerge:
-    uses: timmo001/workflows/.github/workflows/renovate-automerge.yml@6e3616d0d48c9c8ed9865b648107140b99b16551 # 20261024.0
+    uses: timmo001/workflows/.github/workflows/renovate-automerge.yml@ec83ce0c29daba5e0b7beac14cf27ec2f2b814ec # 20261215.0
     permissions:
       pull-requests: write
       contents: write
